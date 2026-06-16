@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Workout Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+
+<h1>Personalized Workout & Diet Planner</h1>
+
+<form action="/predict" method="POST">
+
+    <input type="number" name="age" placeholder="Enter Age" required>
+
+    <select name="gender">
+        <option>Male</option>
+        <option>Female</option>
+    </select>
+
+    <select name="goal">
+        <option>Weight Loss</option>
+        <option>Muscle Gain</option>
+    </select>
+
+    <button type="submit">Get Plan</button>
+
+</form>
+
+</body>
+</html>
